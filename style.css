@@ -254,15 +254,16 @@ footer {
     }
     
 
-/* IDENTIDADE VISUAL - COLMEIA ORIGINAL */
+/* IDENTIDADE VISUAL - FOR YOU DOCES */
 
 header,
 footer {
     background-color: #54291c;
+
     background-image:
         linear-gradient(
-            rgba(84, 41, 28, 0.88),
-            rgba(84, 41, 28, 0.88)
+            rgba(84, 41, 28, 0.78),
+            rgba(84, 41, 28, 0.78)
         ),
         url("imagens/Fundo_Abelhas.png");
 
@@ -270,13 +271,4 @@ footer {
     background-repeat: no-repeat, repeat;
     background-position: center, center;
 }
-
-
-
-
-
-
-
-
-
 
