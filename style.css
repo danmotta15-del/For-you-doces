@@ -92,7 +92,7 @@ section {
 }
 
 #produtos h2::after {
-    content: " 🐝";
+    content: "";
 }
 
 .produtos-grid {
@@ -253,13 +253,14 @@ footer {
         padding: 20px;
     }
     
-/* IDENTIDADE VISUAL - COLMEIA */
+
+/* IDENTIDADE VISUAL - FOR YOU DOCES */
 
 header,
 footer {
     background-color: #54291c;
     background-image: url("imagens/Fundo_Abelhas.png");
-    background-size: 320px;
+    background-size: 640px auto;
     background-repeat: repeat;
     background-position: center;
 }
