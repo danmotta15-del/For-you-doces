@@ -264,6 +264,17 @@ footer {
     background-position: center;
 }
 
+/* TESTE DO NOVO FUNDO */
+
+header,
+footer {
+    background-color: #54291c;
+    background-image: url("imagens/8B41CA13-124C-4A33-BFA9-4FA2CF78554D.png");
+    background-size: 320px;
+    background-repeat: repeat;
+    background-position: center;
+}
+
 
 
 
