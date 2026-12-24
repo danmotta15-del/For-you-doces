@@ -254,16 +254,25 @@ footer {
     }
     
 
+
 /* IDENTIDADE VISUAL - FOR YOU DOCES */
 
 header,
 footer {
     background-color: #54291c;
-    background-image: url("imagens/Fundo_Abelhas.png");
-    background-size: 640px auto;
-    background-repeat: repeat;
-    background-position: center;
+
+    background-image:
+        linear-gradient(
+            rgba(84, 41, 28, 0.40),
+            rgba(84, 41, 28, 0.40)
+        ),
+        url("imagens/Fundo_Abelhas.png");
+
+    background-size: auto, 480px auto;
+    background-repeat: no-repeat, repeat;
+    background-position: center, center;
 }
+
 
 
 
