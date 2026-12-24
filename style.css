@@ -250,10 +250,9 @@ footer {
 
     #sobre {
         margin: 15px;
-        padding: 20px;
+        padding: 20px;    
     }
     
-
 /* IDENTIDADE VISUAL - FOR YOU DOCES */
 
 header,
@@ -262,8 +261,8 @@ footer {
 
     background-image:
         linear-gradient(
-            rgba(84, 41, 28, 0.78),
-            rgba(84, 41, 28, 0.78)
+            rgba(84, 41, 28, 0.90),
+            rgba(84, 41, 28, 0.90)
         ),
         url("imagens/Fundo_Abelhas.png");
 
@@ -272,3 +271,5 @@ footer {
     background-position: center, center;
 }
 
+    
+    
