@@ -255,6 +255,7 @@ footer {
     
 
 
+
 /* IDENTIDADE VISUAL - FOR YOU DOCES */
 
 header,
@@ -263,8 +264,8 @@ footer {
 
     background-image:
         linear-gradient(
-            rgba(84, 41, 28, 0.40),
-            rgba(84, 41, 28, 0.40)
+            rgba(84, 41, 28, 0.30),
+            rgba(84, 41, 28, 0.30)
         ),
         url("imagens/Fundo_Abelhas.png");
 
