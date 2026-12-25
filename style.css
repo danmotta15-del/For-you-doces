@@ -15,9 +15,15 @@ body {
 /* CABEÇALHO */
 header {
     background-color: #54291c;
-    background-image: url("imagens/IMG_4257.jpeg");
+    background-image:
+        linear-gradient(
+            rgba(84, 41, 28, 0.40),
+            rgba(84, 41, 28, 0.40)
+        ),
+        url("imagens/IMG_4257.jpeg");
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
     color: #ffcc30;
     text-align: center;
     padding: 20px 15px;
@@ -57,7 +63,10 @@ nav a:hover {
 /* INÍCIO */
 #inicio {
     background:
-        linear-gradient(rgba(84, 41, 28, 0.65), rgba(84, 41, 28, 0.65)),
+        linear-gradient(
+            rgba(84, 41, 28, 0.65),
+            rgba(84, 41, 28, 0.65)
+        ),
         url("imagens/Bolo6.jpeg");
     background-size: cover;
     background-position: center;
@@ -143,7 +152,7 @@ section {
     color: #542b1d;
 }
 
-/* CONTATO */
+/* CONTACTO */
 #contacto {
     background-color: #fff0c2;
     color: #54291c;
@@ -204,9 +213,15 @@ section {
 /* RODAPÉ */
 footer {
     background-color: #54291c;
-    background-image: url("imagens/IMG_4257.jpeg");
+    background-image:
+        linear-gradient(
+            rgba(84, 41, 28, 0.40),
+            rgba(84, 41, 28, 0.40)
+        ),
+        url("imagens/IMG_4257.jpeg");
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
     color: #FFF8E8;
     text-align: center;
     padding: 25px;
@@ -214,7 +229,6 @@ footer {
 }
 
 /* AJUSTES PARA CELULAR */
-
 @media (max-width: 650px) {
     header {
         padding: 20px 12px;
@@ -251,14 +265,6 @@ footer {
 
     #sobre {
         margin: 15px;
-        padding: 20px;    
-    }
-    
-    #sobre {
-        margin: 15px;
         padding: 20px;
     }
-
-
-    
-    
+}
