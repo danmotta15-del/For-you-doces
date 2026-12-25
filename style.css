@@ -17,8 +17,8 @@ header {
     background-color: #54291c;
     background-image:
         linear-gradient(
-            rgba(84, 41, 28, 0.40),
-            rgba(84, 41, 28, 0.40)
+            rgba(84, 41, 28, 0.15),
+            rgba(84, 41, 28, 0.15)
         ),
         url("imagens/IMG_4257.jpeg");
     background-size: cover;
@@ -215,8 +215,8 @@ footer {
     background-color: #54291c;
     background-image:
         linear-gradient(
-            rgba(84, 41, 28, 0.40),
-            rgba(84, 41, 28, 0.40)
+            rgba(84, 41, 28, 0.15),
+            rgba(84, 41, 28, 0.15)
         ),
         url("imagens/IMG_4257.jpeg");
     background-size: cover;
@@ -267,4 +267,11 @@ footer {
         margin: 15px;
         padding: 20px;
     }
+}
+/* TEXTO DO RODAPÉ */
+footer p {
+    max-width: 65%;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.4;
 }
