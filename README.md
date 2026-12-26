@@ -64,45 +64,4 @@ This project represents an important step in my web development learning journey
 
 ## 👨‍💻 Developer
 
-Daniel Motta
-
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-# 🇬🇧 For You Doces — English Version
-
-A web development project created for For You Doces, designed to showcase its products and make it easier for customers to get in touch.
-
-## 🌐 Visit the website
-
-[Visit For You Doces](https://danmotta15-del.github.io/For-you-doces/)
-
-## 💻 Technologies Used
-
-- HTML5
-- CSS3
-
-## ✨ Features
-
-- Brand presentation.
-- Product catalog.
-- About section.
-- WhatsApp and Instagram contact links.
-- Responsive layout for mobile devices.
-
-## 🎯 Project Goal
-
-To put into practice the basic web development skills acquired during my IT Management studies.
-
-## 📚 Learning Experience
-
-This project represents an important step in my web development learning journey. It was developed through hands-on practice and AI assistance, providing experience with HTML structure, CSS styling, file organization, and website publishing.
-
-## 👨‍💻 Developer
-
-Daniel Motta
-
-[GitHub](https://github.com/danmotta15-del)  
-[LinkedIn](https://www.linkedin.com/)
-
-[GitHub](https://github.com/danmotta15-del)  
-[LinkedIn](https://www.linkedin.com/)
+Daniel Mota
