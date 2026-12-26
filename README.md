@@ -29,7 +29,7 @@ Este projeto representa uma etapa da minha evolução em desenvolvimento web. Fo
 
 ## 👨‍💻 Desenvolvedor
 
-Daniel Motta
+Daniel Mota
 
 ---
 
