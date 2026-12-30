@@ -297,3 +297,16 @@ footer p {
     object-position: center;
     border-radius: 8px;
 }
+.link-galeria {
+    display: block;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.link-galeria img {
+    transition: opacity 0.2s ease;
+}
+
+.link-galeria:hover img {
+    opacity: 0.85;
+}
