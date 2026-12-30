@@ -310,3 +310,19 @@ footer p {
 .link-galeria:hover img {
     opacity: 0.85;
 }
+/* ORGANIZAÇÃO DA GALERIA DE BOLOS */
+.galeria-bolos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+}
+
+.galeria-bolos img {
+    display: block;
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+}
