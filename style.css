@@ -282,3 +282,18 @@ footer p {
     text-align: center;
     line-height: 1.4;
 }
+
+/* GALERIA DE BOLOS */
+.galeria-bolos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+.galeria-bolos img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+}
